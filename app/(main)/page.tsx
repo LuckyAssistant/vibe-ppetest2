@@ -13,7 +13,7 @@ export default function Home() {
   let [status, setStatus] = useState<
     "initial" | "creating" | "created" | "updating" | "updated"
   >("initial");
-  let [prompt, setPrompt] = useState("Build a calculator app");
+  let [prompt, setPrompt] = useState("Build a calculator apptest");
   let models = [
     {
       label: "byteplus-model-ark",
